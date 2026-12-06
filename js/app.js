@@ -183,7 +183,8 @@ Views.config = {
           <label class="btn" for="c-import">${icon('undo')} Restaurar backup</label>
           <input id="c-import" type="file" accept="application/json,.json" hidden>
         </div>
-      </div>`;
+      </div>
+      <p class="muted small" style="text-align:center"><a href="privacidade.html" target="_blank" rel="noopener">Política de privacidade</a></p>`;
   },
   after() {
     $('#f-store').onsubmit = e => {
