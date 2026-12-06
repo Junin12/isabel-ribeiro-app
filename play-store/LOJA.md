@@ -15,3 +15,8 @@
 
 ## Política de privacidade
 https://wiapps.com.br/isabel-ribeiro-app/privacidade.html
+
+## Imagens prontas para a ficha
+- `play-store/capturas/`: 6 capturas de celular 1080×1920 (JPEG), feitas com dados de exemplo, nunca com dados reais: 1-inicio.jpg, 2-clientes.jpg, 3-vendas.jpg, 4-carteira.jpg, 5-painel.jpg, 6-revendedoras.jpg.
+- `play-store/destaque-1024x500.png`: imagem de destaque.
+- Ícone 512: o mesmo PNG do app.
