@@ -126,3 +126,8 @@ apps-script/Code.gs backend no Google Drive
 - **Publicar:** GitHub Pages; cópia no cPanel pelo wiapps-site.
 - **Chaves e senhas:** URL do Apps Script em `js/config.js`. A **chave secreta** do banco aparece no Registro de execução do Apps Script e é colada em Configurações em cada aparelho (fica só no aparelho). Nunca coloque o valor de uma chave neste arquivo.
 <!-- manutencao:fim -->
+
+## Play Store
+- Pacote para virar app Android (TWA) em [`play-store/`](play-store/). Recomendação: **teste fechado** só com a Isabel e as revendedoras (ver `LOJA.md`).
+- O `sw.js` agora guarda o app inteiro na instalação. **Suba o número do `CACHE` a cada publicação.**
+- Chart.js, jsPDF e as fontes ficam no repo (`vendor/` e `fonts/`), sem CDN.

@@ -1,0 +1,40 @@
+{
+  "packageId": "br.com.wiapps.isabelribeiro",
+  "host": "wiapps.com.br",
+  "name": "Isabel Ribeiro Semijoias",
+  "launcherName": "Isabel Ribeiro",
+  "display": "standalone",
+  "orientation": "default",
+  "themeColor": "#141414",
+  "themeColorDark": "#141414",
+  "navigationColor": "#141414",
+  "navigationColorDark": "#141414",
+  "navigationDividerColor": "#141414",
+  "navigationDividerColorDark": "#141414",
+  "backgroundColor": "#141414",
+  "enableNotifications": false,
+  "startUrl": "/isabel-ribeiro-app/index.html",
+  "iconUrl": "https://wiapps.com.br/isabel-ribeiro-app/icons/icon-512.png",
+  "maskableIconUrl": "https://wiapps.com.br/isabel-ribeiro-app/icons/icon-maskable-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "android"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://wiapps.com.br/isabel-ribeiro-app/index.htmlmanifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://wiapps.com.br/isabel-ribeiro-app/index.html",
+  "minSdkVersion": 21,
+  "orientationLock": false
+}
